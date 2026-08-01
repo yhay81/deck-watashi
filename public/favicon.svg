@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="デッキ渡し">
+  <rect width="64" height="64" rx="14" fill="#1c2a39"/>
+  <rect x="12" y="13" width="26" height="38" rx="4" fill="#f4e9d8" stroke="#d8a43a" stroke-width="3"/>
+  <path d="M27 23h24v28H27" fill="#2f7e78" stroke="#f4e9d8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M22 32h21m0 0-7-7m7 7-7 7" fill="none" stroke="#c85a46" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+

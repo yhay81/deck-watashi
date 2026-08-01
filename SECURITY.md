@@ -1,0 +1,5 @@
+# Security
+
+セキュリティ上の問題はGitHubのPrivate vulnerability reportingから報告してください。公開Issueへ秘密情報や管理URLを貼らないでください。
+
+管理鍵はURL fragmentで利用者のブラウザだけに保持し、サーバーにはSHA-256ハッシュのみ保存します。

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /*/manage
+
+Sitemap: https://deck-watashi.yhay81.com/sitemap.xml
+

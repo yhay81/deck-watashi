@@ -1,0 +1,16 @@
+{
+  "name": "デッキ渡し",
+  "short_name": "デッキ渡し",
+  "description": "自分のデッキレシピを、画像なしで保全・共有する公開デッキ棚。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4e9d8",
+  "theme_color": "#1c2a39",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
