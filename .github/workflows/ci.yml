@@ -2,14 +2,12 @@ name: ci
 
 on:
   pull_request:
-  push:
-    branches: [main]
-
 permissions:
   contents: read
 
 jobs:
   quality:
+    timeout-minutes: 1
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
